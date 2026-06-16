@@ -2,7 +2,7 @@ import React from 'react';
 
 const Loader = () => {
   return (
-    <div className="flex items-center justify-center min-h-[calc(100dvh-64px)] w-full">
+    <div className="flex items-center justify-center h-[70vh] w-full">
       <div className="relative flex items-center justify-center">
         {/* Outer glowing ring */}
         <div className="w-12 h-12 rounded-full border-2 border-indigo-500/20 border-t-indigo-500 animate-spin"></div>

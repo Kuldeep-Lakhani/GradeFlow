@@ -149,7 +149,7 @@ const MarksPage = () => {
         <div className="shrink-0">
           <button
             onClick={() => setIsAddMarksOpen(true)}
-            className="bg-gradient-to-r from-violet-500 to-fuchsia-600 hover:from-violet-600 hover:to-fuchsia-700 text-white font-medium py-2.5 px-4.5 rounded-xl text-sm transition-all duration-200 active:scale-[0.98] shadow-lg shadow-violet-500/10 hover:shadow-violet-500/20 cursor-pointer flex items-center gap-1.5"
+            className="bg-gradient-to-r from-indigo-500 to-indigo-600 hover:from-indigo-600 hover:to-indigo-700 text-white font-medium py-2.5 px-4.5 rounded-xl text-sm transition-all duration-200 active:scale-[0.98] shadow-lg shadow-indigo-500/10 hover:shadow-indigo-500/20 cursor-pointer flex items-center gap-1.5"
           >
             <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M12 4v16m8-8H4" />
